@@ -1,0 +1,6 @@
+# PyTorch устанавливается отдельно из репозитория CUDA 12.8
+numpy
+pandas
+scikit-learn
+matplotlib
+pytest
